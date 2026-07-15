@@ -1,32 +1,30 @@
-# React + TypeScript + Vite
+# Ecom Experts Task — Security System Builder
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Data-driven React + TypeScript implementation of a two-column security-system
+configurator: a 4-step accordion builder on the left, a live review panel on
+the right.
 
-Currently, two official plugins are available:
+## Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React + TypeScript + Vite
+- No UI framework — custom CSS, 2 responsive tiers (desktop/tablet split, mobile stacked)
 
-## React Compiler
+## Data model
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Everything renders from [`src/data/products.json`](src/data/products.json)
+(shape defined in [`src/data/types.ts`](src/data/types.ts)). No per-product
+markup — add/edit a product by editing the JSON.
 
-## Expanding the Oxlint configuration
+## State
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+[`src/context/StoreContext.tsx`](src/context/StoreContext.tsx) is the single
+source of truth: quantities are keyed by `productId` or `productId:variantId`,
+so a product card's stepper and its review-panel line always read/write the
+same value — no manual sync code.
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+## Run locally
+
+```bash
+npm install
+npm run dev
 ```
-
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
