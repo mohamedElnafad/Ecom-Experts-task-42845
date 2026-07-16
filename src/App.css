@@ -63,10 +63,14 @@
 }
 .accordion-step__body {
   padding: 0 20px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
 .accordion-step__next {
-  display: block;
-  width: 100%;
+  display: flex;
+  align-items: center;
   margin-top: 16px;
   padding: 12px;
   background: #fff;
@@ -81,6 +85,14 @@
   display: grid;
   grid-template-columns: repeat(5, 1fr);
   gap: 16px;
+}
+/* single-product step (e.g. plan, accessories) — center the lone card instead of stretching it into column 1 */
+.product-grid:has(> .product-card:only-child) {
+  grid-template-columns: 1fr;
+}
+.product-card:only-child {
+  max-width: 320px;
+  margin: 0 auto;
 }
 .product-card {
   position: relative;
@@ -308,7 +320,6 @@
   gap: 10px;
   align-items: flex-start;
   padding: 12px 0;
-  border-top: 1px solid var(--color-border);
   font-size: 12px;
   color: var(--color-muted);
 }
@@ -334,6 +345,10 @@
   font-size: 11px;
   color: var(--color-muted);
   margin-bottom: 4px;
+  padding: 8px;
+  background-color: var(--color-primary);
+  border-radius: 6px;
+  color: white;
 }
 .review-panel__total-row {
   display: flex;
@@ -371,16 +386,118 @@
 
 /* ================= RESPONSIVE ================= */
 
-/* Tablet / narrow desktop — tighten product grid to 2 columns */
-@media (max-width: 1023px) {
+/* Narrow desktop — review panel moves beside the builder (sidebar), collapses its own 2-col split */
+@media (min-width: 1060px) and (max-width: 1200px) {
+  .app-shell {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    align-items: start;
+    gap: 16px;
+    padding: 24px 16px 60px;
+  }
+  .review-panel {
+    grid-template-columns: 1fr;
+    position: sticky;
+    top: 16px;
+    padding: 16px;
+  }
+  .review-panel__guarantee,
+  .review-panel__totals,
+  .review-panel__checkout,
+  .review-panel__save-later {
+    grid-column: 1;
+  }
+  .review-panel__intro h2 {
+    font-size: 17px;
+  }
+  .guarantee-badge {
+    width: 52px;
+    height: 52px;
+  }
   .product-grid {
     grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  /* odd leftover card at end of a 2-col grid — center it across the full row */
+  .product-card:last-child:nth-child(odd):not(:only-child) {
+    grid-column: 1 / -1;
+    max-width: calc(50% - 5px);
+    margin: 0 auto;
+  }
+  .product-card {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+  }
+  .product-card__title {
+    font-size: 13px;
+  }
+  .product-card__description {
+    font-size: 11px;
+    margin-bottom: 6px;
+  }
+  .accordion-step__header {
+    padding: 12px 14px;
+  }
+  .accordion-step__body {
+    padding: 0 14px 14px;
+  }
+}
+
+/* Tablet — below the sidebar band, back to stacked (review below builder), tightened spacing */
+@media (min-width: 641px) and (max-width: 1059px) {
+  .app-shell {
+    padding: 24px 16px 60px;
+    gap: 16px;
+  }
+  .review-panel {
+    gap: 20px;
+    padding: 16px;
+  }
+  .review-panel__intro h2 {
+    font-size: 17px;
+  }
+  .guarantee-badge {
+    width: 52px;
+    height: 52px;
+  }
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  /* odd leftover card at end of a 2-col grid — center it across the full row */
+  .product-card:last-child:nth-child(odd):not(:only-child) {
+    grid-column: 1 / -1;
+    max-width: calc(50% - 5px);
+    margin: 0 auto;
+  }
+  .product-card {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+  }
+  .product-card__title {
+    font-size: 13px;
+  }
+  .product-card__description {
+    font-size: 11px;
+    margin-bottom: 6px;
+  }
+  .accordion-step__header {
+    padding: 12px 14px;
+  }
+  .accordion-step__body {
+    padding: 0 14px 14px;
   }
 }
 
 /* Mobile — everything single column, review panel split collapses too */
 @media (max-width: 640px) {
   .app-shell {
+    display: flex;
+    flex-direction: column;
     padding: 16px 12px 48px;
   }
   .product-grid {
@@ -388,6 +505,7 @@
   }
   .review-panel {
     display: block;
+    position: static;
   }
   .accordion-step__header {
     padding: 14px 16px;

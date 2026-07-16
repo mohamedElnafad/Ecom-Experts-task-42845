@@ -1,4 +1,4 @@
-export type Category = 'cameras' | 'plan' | 'sensors' | 'accessories';
+export type Category = "cameras" | "plan" | "sensors" | "accessories";
 
 export interface Variant {
   id: string;
@@ -12,15 +12,14 @@ export interface Product {
   title: string;
   description?: string;
   image: string;
-  badge?: string;       // "Save 22%"
-  promoBar?: string;    // static countdown text e.g. "24 : 25"
+  promoBar?: string; // static countdown text e.g. "24 : 25"
   learnMoreUrl?: string;
   compareAtPrice?: number; // omit -> no strike-through price
   price: number;
-  priceUnit?: string;      // "/mo" for plan items
-  variants?: Variant[];    // omit -> no color chip row
-  locked?: boolean;        // true -> stepper disabled, qty fixed (e.g. required hub)
-  seedQty?: number;        // initial quantity on load
+  priceUnit?: string; // "/mo" for plan items
+  variants?: Variant[]; // omit -> no color chip row
+  locked?: boolean; // true -> stepper disabled, qty fixed (e.g. required hub)
+  seedQty?: number; // initial quantity on load
 }
 
 export interface Step {

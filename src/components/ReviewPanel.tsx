@@ -30,6 +30,7 @@ export function ReviewPanel() {
     <div className="review-panel">
       <div>
         <div className="review-panel__intro">
+          <p>Review</p>
           <h2>Your security system</h2>
           <p>
             Review your personalized protection system designed to keep what
