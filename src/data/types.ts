@@ -12,6 +12,7 @@ export interface Product {
   title: string;
   description?: string;
   image: string;
+  badge?: string; // "Save 22%"
   promoBar?: string; // static countdown text e.g. "24 : 25"
   learnMoreUrl?: string;
   compareAtPrice?: number; // omit -> no strike-through price

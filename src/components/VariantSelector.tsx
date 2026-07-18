@@ -16,7 +16,7 @@ export function VariantSelector({ variants, activeVariantId, onSelect }: Variant
           className={`variant-chip ${activeVariantId === v.id ? 'variant-chip--active' : ''}`}
           onClick={() => onSelect(v.id)}
         >
-          <img src={v.swatch} alt="" className="variant-chip__swatch" />
+          <img src={v.swatch} alt="" className="variant-chip__swatch" loading="lazy" />
           <span>{v.label}</span>
         </button>
       ))}

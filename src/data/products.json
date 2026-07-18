@@ -4,15 +4,27 @@
     "category": "cameras",
     "title": "Wyze Cam v4",
     "description": "The clearest Wyze Cam ever made.",
-    "image": "/assets/products/wyze-cam-v4-white.svg",
+    "image": "/assets/products/wyze-cam-v4-white.webp",
     "badge": "Save 22%",
     "learnMoreUrl": "#",
     "compareAtPrice": 35.98,
     "price": 27.98,
     "variants": [
-      { "id": "white", "label": "White", "swatch": "/assets/products/wyze-cam-v4-white.svg" },
-      { "id": "grey", "label": "Grey", "swatch": "/assets/products/wyze-cam-v4-grey.png" },
-      { "id": "black", "label": "Black", "swatch": "/assets/products/wyze-cam-v4-black.png" }
+      {
+        "id": "white",
+        "label": "White",
+        "swatch": "/assets/products/wyze-cam-v4-white.webp"
+      },
+      {
+        "id": "grey",
+        "label": "Grey",
+        "swatch": "/assets/products/wyze-cam-v4-grey.png"
+      },
+      {
+        "id": "black",
+        "label": "Black",
+        "swatch": "/assets/products/wyze-cam-v4-black.png"
+      }
     ],
     "seedQty": 1
   },
@@ -21,13 +33,22 @@
     "category": "cameras",
     "title": "Wyze Cam Pan v3",
     "description": "360° pan and 180° tilt security camera.",
-    "image": "/assets/products/wyze-cam-pan-v3.svg",
+    "image": "/assets/products/wyze-cam-pan-v3.webp",
+    "badge": "Save 12%",
     "learnMoreUrl": "#",
     "compareAtPrice": 39.98,
     "price": 34.98,
     "variants": [
-      { "id": "white", "label": "White", "swatch": "/assets/products/wyze-cam-pan-v3-white.png" },
-      { "id": "black", "label": "Black", "swatch": "/assets/products/wyze-cam-pan-v3-black.png" }
+      {
+        "id": "white",
+        "label": "White",
+        "swatch": "/assets/products/wyze-cam-pan-v3-white.png"
+      },
+      {
+        "id": "black",
+        "label": "Black",
+        "swatch": "/assets/products/wyze-cam-pan-v3-black.png"
+      }
     ],
     "seedQty": 2
   },
@@ -36,15 +57,23 @@
     "category": "cameras",
     "title": "Wyze Cam Floodlight v2",
     "description": "2K floodlight camera with a 160° wide-angle view for your garage.",
-    "image": "/assets/products/wyze-cam-floodlight-v2.svg",
+    "image": "/assets/products/wyze-cam-floodlight-v2.webp",
     "badge": "Save 22%",
     "promoBar": "24 : 25",
     "learnMoreUrl": "#",
     "compareAtPrice": 89.98,
     "price": 69.98,
     "variants": [
-      { "id": "white", "label": "White", "swatch": "/assets/products/wyze-cam-floodlight-v2-white.png" },
-      { "id": "black", "label": "Black", "swatch": "/assets/products/wyze-cam-floodlight-v2-black.png" }
+      {
+        "id": "white",
+        "label": "White",
+        "swatch": "/assets/products/wyze-cam-floodlight-v2-white.png"
+      },
+      {
+        "id": "black",
+        "label": "Black",
+        "swatch": "/assets/products/wyze-cam-floodlight-v2-black.png"
+      }
     ],
     "seedQty": 0
   },
@@ -53,7 +82,7 @@
     "category": "cameras",
     "title": "Wyze Duo Cam Doorbell",
     "description": "Two cameras. Two views. Double the porch protection.",
-    "image": "/assets/products/wyze-duo-cam-doorbell.svg",
+    "image": "/assets/products/wyze-duo-cam-doorbell.webp",
     "learnMoreUrl": "#",
     "price": 69.98,
     "seedQty": 0
@@ -63,12 +92,20 @@
     "category": "cameras",
     "title": "Wyze Battery Cam Pro",
     "description": "Protect anywhere. See everything in 2.5K HDR. No power outlet or electrician needed.",
-    "image": "/assets/products/wyze-battery-cam-pro.svg",
+    "image": "/assets/products/wyze-battery-cam-pro.webp",
     "learnMoreUrl": "#",
     "price": 89.98,
     "variants": [
-      { "id": "white", "label": "White", "swatch": "/assets/products/wyze-battery-cam-pro-white.png" },
-      { "id": "black", "label": "Black", "swatch": "/assets/products/wyze-battery-cam-pro-black.png" }
+      {
+        "id": "white",
+        "label": "White",
+        "swatch": "/assets/products/wyze-battery-cam-pro-white.png"
+      },
+      {
+        "id": "black",
+        "label": "Black",
+        "swatch": "/assets/products/wyze-battery-cam-pro-black.png"
+      }
     ],
     "seedQty": 0
   },

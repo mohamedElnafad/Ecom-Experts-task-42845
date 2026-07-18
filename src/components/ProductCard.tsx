@@ -14,12 +14,14 @@ export function ProductCard({ product }: { product: Product }) {
 
   return (
     <div className={`product-card ${selected ? "product-card--selected" : ""}`}>
+      {product.badge && <span className="product-card__badge">{product.badge}</span>}
       <img
         src={product.image}
         alt={product.title}
         className="product-card__image"
+        loading="lazy"
       />
-      <div>
+      <div className="product-card__body">
         <h3 className="product-card__title">{product.title}</h3>
         {product.description && (
           <p className="product-card__description">

@@ -51,6 +51,7 @@ export function ReviewPanel() {
                       src={line.product.image}
                       alt=""
                       className="review-line__thumb"
+                      loading="lazy"
                     />
                     <div className="review-line__name">
                       {line.product.title}
